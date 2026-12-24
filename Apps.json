@@ -1,0 +1,390 @@
+{
+  
+  "apps": [
+    {
+      "title": "SmartTube   👍 😄",
+      "description": "Отличная замена штатному YouTube. Удобный интерфейс, автофреймрейт (для приставок), отсутствие рекламы и SponsorBlock. Стабильная версия.",
+      "url": "https://vh6282741.eurodir.ru/apk/SmartTube_stable_31.73_armeabi-v7a.apk",
+      "category": "YouTube"
+    },
+    
+    {
+      "title": "YouTube for Android TV",
+      "description": "Официальное приложение YouTube.\nДля телеприставок, HDMI-донглов на Android, телевизоров на Android TV.",
+      "url": "https://vh6282741.eurodir.ru/apk/YouTube+6.09.300+(arm).apk",
+      "category": "YouTube"
+    },
+    
+    {
+      "title": "RuTube",
+      "description": "'альтернатива' Youtube.",
+      "url": "https://vh6282741.eurodir.ru/apk/RutubeTv.release.31.22.0.TV-general.412200002.apk",
+      "category": "YouTube"
+    },
+    {
+      "title": "VK Видео",
+      "description": "'альтернатива' Youtube.",
+      "url": "https://vh6282741.eurodir.ru/apk/VK_Video_(AndroidTV)_(RS)_v.2.115(67691)(9.0-16.0)(arm7a,arm64-8a).apk",
+      "category": "YouTube"
+    },
+    {
+      "title": "Lampa",
+      "description": "Онлайн-кинотеатр для Андроид с огромным выбором фильмов и сериалов, который постоянно обновляется и дополняется новыми релизами. Это изменённая версия приложения Lampa, но в отличие от него, все модули поиска и воспроизведения уже интегрированы в приложение, а в конфигурации нужно лишь при необходимости настроить интерфейс под слабое устройство и выбрать плеер для воспроизведения контента (внешний или внутренний).",
+      "url": "https://vh6282741.eurodir.ru/apk/LampaS+1.13.7.apk",
+      "category": "Кинозалы"
+    },
+   
+     {
+      "title": "Prisma TV",
+      "description": "онлайн-кинотеатр для Андроид с огромным выбором фильмов и сериалов, который постоянно обновляется и дополняется новыми релизами. Это изменённая версия приложения Lampa, но в отличие от него, все модули поиска и воспроизведения уже интегрированы в приложение, а в конфигурации нужно лишь при необходимости настроить интерфейс под слабое устройство и выбрать плеер для воспроизведения контента (внешний или внутренний).",
+      "url": "https://vh6282741.eurodir.ru/apk/Prisma.v0.8.4.apk",
+      "category": "Кинозалы"
+    },
+    
+     {
+      "title": "Prisma TV_Новая",
+      "description": "онлайн-кинотеатр для Андроид с огромным выбором фильмов и сериалов, который постоянно обновляется и дополняется новыми релизами. Это изменённая версия приложения Lampa, но в отличие от него, все модули поиска и воспроизведения уже интегрированы в приложение, а в конфигурации нужно лишь при необходимости настроить интерфейс под слабое устройство и выбрать плеер для воспроизведения контента (внешний или внутренний).",
+      "url": "https://vh6282741.eurodir.ru/apk/Prisma.v1.4.1.apk",
+      "category": "Кинозалы"
+    },
+    
+   {
+      "title": "KinoTrend",
+      "description": "Только качественные по картинке и звуку релизы за последние 90 дней. Только торренты. Сериалов нет!",
+      "url": "https://vh6282741.eurodir.ru/apk/KinoTrend-2.3.8.apk",
+      "category": "Кинозалы"
+    },
+    {
+      "title": "LazyMedia Deluxe  😄",
+      "description": "Обширный каталог фильмов и сериалов. В модификации разблокирован PRO, удалена реклама и аналитика. Удалено авто обновление 😄.",
+      "url": "https://vh6282741.eurodir.ru/apk/LazyMedia Deluxe Pro 3.482.apk",
+      "category": "Кинозалы"
+    },
+    {
+      "title": "NUM",
+      "description": "Отличное приложение для поиска видео на самых популярных торрент-трекерах. Только торренты!",
+      "url": "https://vh6282741.eurodir.ru/apk/NoUI-Movies-1.0.147.apk",
+      "category": "Кинозалы"
+    },
+    {
+      "title": "Kino HD",
+      "description": "Очень модный клиент online-кинотеатров. Множество фильмов, сериалов, трейлеров. Бесплатно. Быстро. Удобно. Рекомендую 👍\nОсобенности: В модификации получен PREMIUM, заблокирована аналитика и реклама 😁 (Mod by Alex.Strannik)",
+      "url": "https://vh6282741.eurodir.ru/apk/Kino HD Pro v3.6.1fix.apk",
+      "category": "Кинозалы"
+    },
+    
+     {
+      "title": "Lift",
+      "description": "Аналог Zona. Без рекламы.",
+      "url": "https://vh6282741.eurodir.ru/apk/Lift 0.2.52.apk",
+      "category": "Кинозалы"
+    },
+    {
+      "title": "Seena",
+      "description": "Аналог Zona. Без рекламы.",
+      "url": "https://vh6282741.eurodir.ru/apk/Seena-1.8.7.apk",
+      "category": "Кинозалы"
+    },
+    {
+      "title": "FreeZona",
+      "description": "Zona без рекламы. 31 000 популярнейших фильмов с описанием и рейтингом.",
+      "url": "https://vh6282741.eurodir.ru/apk/Zona+Mod+3.0.50.apk",
+      "category": "Кинозалы" 
+    },
+    
+    {
+      "title": "Zona",
+      "description": "31 000 популярнейших фильмов с описанием и рейтингом.",
+      "url": "https://vh6282741.eurodir.ru/apk/Zona_old.apk",
+      "category": "Кинозалы" 
+    },
+   
+  
+    {
+      "title": "Медиаплеер Виму 📺",
+      "description": "Великолепный мультимедиа проигрыватель для ваших ТВ-приставок. Поддерживает воспроизводения мультимедиа с сетевых ресурсов (в том числе через Samba). Может быть использован в качестве проигрывателя мультимедиа, ссылки на которые выдают поисковые агрегаторы (Viewbox, LazyMediaDeluxe и им подобные). В наличии необходимый минимум настроек внешнего вида. Годнота 👍\nОсобенности:\n Версия из RuStore, внутри только русский язык, доступ к файловой системе устройства отключен по умолчанию (можно включить в настройках)",
+      "url": "https://vh6282741.eurodir.ru/apk/Vimu-MediaPlayer-12.00.apk",
+      "category": "Видеоплеер"
+    },
+
+   
+  
+    {
+      "title": "RuStore",
+      "description": "RuStore отечественный магазин приложений от VK для Android TV устройств.",
+      "url": "https://vh6282741.eurodir.ru/apk/RuStore_(AndroidTV)_v.1.113.0.3(1113003)(8.0-17.0)(arm7a,arm64-8a,x86,x86-64).apk",
+      "category": "Альтернативный маркет"
+    },
+ 
+    {
+      "title": "Яндекс Браузер для ТВ",
+      "description": "Быстрый и безопасный браузер для ТВ.",
+      "url": "https://vh6282741.eurodir.ru/apk/Яндекс Браузер_v25.4.1.516(250410516).apk",
+      "category": "Браузеры"
+    },
+    {
+      "title": "Browser for Android TV",
+      "description": "Известный браузер, адаптированный для ATV.",
+      "url": "https://vh6282741.eurodir.ru/apk/Browser-for-TV-2.4.3 (one).apk",
+      "category": "Браузеры"
+    },
+   
+    {
+      "title": "TV Bro: Веб браузер для Android TV",
+      "description": "Веб-браузер, оптимизированный для Android TV.(Mod by Alex.Strannik)",
+      "url": "https://strannikmodz.me/index.php?do=download&id=4573",
+      "category": "Браузеры"
+    },
+    {
+      "title": "Webview",
+      "description": "",
+      "url": "https://vh6282741.eurodir.ru/apk/Android_System_WebView.apk",
+      "category": "Браузеры"
+    },
+    
+   {
+      "title": "ATV поиск",
+      "description": "Поиск контента в установленных приложениях",
+      "url": "https://vh6282741.eurodir.ru/apk/ATV-поиск_app-release.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "Send Files To TV",
+      "description": "SFTTV - это простое приложение для подключения вашего Android TV, вашего мобильного устройства Android и вашего персонального компьютера. Оно позволяет быстро и легко обмениваться фильмами, телешоу или любыми файлами между этими устройствами через локальную сеть Wi-Fi. Интернет не требуется.",
+      "url": "https://vh6282741.eurodir.ru/apk/Send+Files+To+TV_1.4.22.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "Projectivy Launcher",
+      "description": "Launcher",
+      "url": "https://vh6282741.eurodir.ru/apk/ProjectivyLauncher.ST-4.72.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "AZ Screen Recorder",
+      "description": "Запись экрана",
+      "url": "https://vh6282741.eurodir.ru/apk/AZ Screen Recorder_v6.7.9(70369).apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "analiti",
+      "description": "Многофункциональный тестер скорости интернета, анализатор Wi-Fi и др.",
+      "url": "https://vh6282741.eurodir.ru/apk/analiti+v2026.04.93969+armeabi-v7a.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "Alpha Backup Pro",
+      "description": "Мощный инструмент резервного копирования и управления приложениями.  Модификация.",
+      "url": "https://cld.pt/dl/download/193fe23f-b88a-44b7-b3c8-1ee43fa4deab/Alpha_Backup_Pro_33.05.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "Power Menu",
+      "description": "Меню выключения, перезагрузки и т.д. Для работы необходим ROOT",
+      "url": "https://cld.pt/dl/download/04f8cd8a-8592-4f55-b12b-85636f03e6fc/PowerMenu.apk",
+      "category": "Утилиты"
+    },
+    {
+      "title": "Uninstaller",
+      "description": "Мощный и легкий деинстоллятор приложений.",
+      "url": "https://cld.pt/dl/download/667bfcd7-6bc7-4f7a-b221-568e456adb70/Uninstaller.apk",
+      "category": "Утилиты"
+    },
+    
+    {
+      "title": "Internet Speedtest",
+      "description": "Проверка скорости соединения (download/upload).",
+      "url": "https://vh6282741.eurodir.ru/apk/Internet Speed Test_v1.23.12.14(60).apk",
+      "category": "Утилиты"
+    },
+    
+    {
+      "title": "Root Explorer",
+      "description": "Root Explorer является непревзойденным диспетчером файлов для пользователей, обладающих правами root. Доступ ко всей файловой системе Android (включая папку с труднонаходимыми данными!).",
+      "url": "https://vh6282741.eurodir.ru/apk/Root+Explorer-v4.12.9_b237.apk",
+      "category": "Файловый менеджер"
+    },
+   
+    {
+      "title": "Файловый менеджер +",
+      "description": "Файловый менеджер + - это простой и мощный Проводник для Android устройств, бесплатный, быстрый и полнофункциональный. Благодаря простому пользовательскому интерфейсу, он чрезвычайно удобен в использовании. Модификация.",
+      "url": "https://vh6282741.eurodir.ru/apk/FileManager-Plus-3.6.0.apk",
+      "category": "Файловый менеджер"
+    },
+    {
+      "title": "TorrServe MatriX - Клиент",
+      "description": "Приложение позволяет просматривать фильмы и сериалы с торрент-трекеров без предварительного скачивания, в режиме \"онлайн\". Необходимо для таких приложений как Lampa, NUM, KinoTrend и т.п. НАЖАТЬ И УДЕРЖИВАТЬ КНОПКУ ОК ДЛЯ ПРОСМОТРА ОБЗОРА",
+      "url": "https://vh6282741.eurodir.ru/apk/TorrServe_MatriX.141.Client-release (1).apk",
+      "app_review": "https://www.youtube.com/playlist?list=PLoIMtcckkf-Olgw_JU09ZMxdNviZL8E14",
+      "category": "Торренты"
+    },
+    
+    
+    {
+      "title": "Tevegram",
+      "description": "Простой и минималистичный клиент для ограниченного общения в Telegram, просмотра мультимедиа из групп и каналов для Android TV. В сиём клиенте реализована управление с помощью пульта. Поддерживает авторизацию пo QR-коду и номеру телефона, сделан на базе TDLIB, способен присылать уведомления о новых сообщениях. (Mod by Alex.Strannik)",
+      "url": "https://vh6282741.eurodir.ru/apk/Telegram_for_TV-3.1.0.apk",
+      "category": "Соцсети"
+    },
+    {
+      "title": "Telegram",
+      "description": "Официальный клиент Telegram. Быстрый и удобный. Особенности: В модификации удалена спонсорская реклама и аналитика. Скрыт спонсор-канал. Быстро работает 👍 😄 (Mod by Alex.Strannik)",
+      "url": "https://vh6282741.eurodir.ru/apk/Telegram_12.5.1.apk",
+      "category": "Соцсети"
+    },
+   
+    {
+      "title": "Аудиокниги",
+      "description": "Приложение 'Слушать всем' - аудиокниги",
+      "url": "https://vh6282741.eurodir.ru/apk/Слушать_всем_1.3.3.apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "Мультфильмы",
+      "description": "Утиные истории, советские и диснейвские. Разные. +Сказки",
+      "url": "https://vh6282741.eurodir.ru/apk/Mult_400_Lite-dW@Rd-.apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "TVZEN",
+      "description": "1000 Каналов",
+      "url": "https://vh6282741.eurodir.ru/apk/tvzen.ottplay_1.01_101.apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "Televizo",
+      "description": "IPTV-плеер с интересным интерфейсом и функционалом. Необходим свой плейлист. Модификация.",
+      "url": "https://vh6282741.eurodir.ru/apk/Televizo_1.9.9.31.apk",
+      "category": "ТВ"
+    },
+   
+  
+    {
+      "title": "ПлейлистIPTV",
+      "description": "Название говорит само за себя.",
+      "url": "https://vh6282741.eurodir.ru/apk/AV.backup",
+      "category": "ТВ"
+    },
+    
+     {
+      "title": "Эфир ТВ+ (официальная версия из Rustore)",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Эфир ТВ+ (официальная версия).apk",
+      "category": "ТВ"
+    },
+    
+    
+    {
+      "title": "ЭфирТВ+ с разблокированной подпиской. Старая версия",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Эфир_v4.2.2.apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "Лайт HD TV с разблокированной подпиской. Новая версия Вар1",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Лайт HD TV Pro (1).apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "Лайт HD TV с разблокированной подпиской. Новая версия Вар2",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Лайт ТВ Pro v5.3.3.apk",
+      "category": "ТВ"
+    },
+     {
+      "title": "Лайт HD TV официальная версия из Rustore",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Лайт_offic.apk",
+      "category": "ТВ"
+    },
+       {
+      "title": "Лайт HD с разблокированной подпиской. Старая версия",
+      "description": "Более 140 общедрступных эфирных каналов, не считая региональных",
+      "url": "https://vh6282741.eurodir.ru/apk/Лайт HD TV 4.2.1 (1).apk",
+      "category": "ТВ"
+    },
+    
+    {
+      "title": "Цифровое ТВ (официальная версия)",
+      "description": "Все основные эфирные каналы",
+      "url": "https://vh6282741.eurodir.ru/apk/Цифровое (официальная версия).apk",
+      "category": "ТВ"
+    },
+ 
+  {
+      "title": "Цифровое ТВ с разблокированной подпиской. Новая версия",
+      "description": "Все основные эфирные каналы",
+      "url": "https://vh6282741.eurodir.ru/apk/Цифровое ТВ 5.3.3.apk",
+      "category": "ТВ"
+    },
+   
+    
+    
+    
+    {
+      "title": "TiviMate",
+      "description": "клон программы TiviMate",
+      "url": "https://vh6282741.eurodir.ru/apk/TiviMate_5.3.3_v5.apk",
+      "category": "ТВ"
+    },
+    {
+      "title": "Шаблон плейлиста",
+      "description": "Название говорит само за себя.",
+      "url": "https://tfrthuikijuyg.online/apk/Заготовка под плейлист.tmb",
+      "category": "ТВ"
+    },
+     
+    {
+      "title": "DRM_Play Lite",
+      "description": "DRM_Play Lite. Приложение с IPTV плейлистом, в котором представлены многие популярные телеканалы.",
+      "url": "https://vh6282741.eurodir.ru/apk/DRM_Play Lite-com.drm_play.lite-36-1.56.2-1778241014844.apk",
+      "category": "ТВ"
+    },
+     
+    {
+      "title": "ByeDPI",
+      "description": "Приложение Android, которое запускает локальный VPN-сервис для обхода DPI (Deep Packet Inspection) и цензуры.",
+      "url": "https://vh6282741.eurodir.ru/apk/ByeByeDPI-v1.8.3-armeabi-v7a-release.apk",
+      "category": "Прочие полезности!"
+    },
+    {
+      "title": "Portal_Connect",
+      "description": "Бесплатное, простое решение против цензуры для Android.",
+      "url": "https://vh6282741.eurodir.ru/apk/PortalConnect-1.3.5-universal.apk",
+      "category": "Прочие полезности!"
+    },
+    
+    {
+      "title": "PORTAL_WG",
+      "description": "Простое, масштабируемое, кроссплатформенное и эффективное решение против государственной цензуры для Android. (https://t.me/powertunnel_dpi)",
+      "url": "https://vh6282741.eurodir.ru/apk/PORTAL_WG-standalone-v1.5.7-softmod.net.apk",
+      "category": "Прочие полезности!"
+    },
+    {
+      "title": "WARPv1_53",
+      "description": "WARP для Portal_WG",
+      "url": "https://vh6282741.eurodir.ru/apk/WARPv1_53.conf",
+      "category": "Прочие полезности!"
+    },
+  
+    {
+      "title": "WARPv1_17",
+      "description": "WARP для Portal_WG",
+      "url": "https://vh6282741.eurodir.ru/apk/WARPv1_17.conf",
+      "category": "Прочие полезности!"
+    },
+    {
+      "title": "WARPv1_74",
+      "description": "WARP для Portal_WG",
+      "url": "https://vh6282741.eurodir.ru/apk/WARPv1_74.conf",
+      "category": "Прочие полезности!"
+    },
+    {
+      "title": "WARPv1_90",
+      "description": "WARP для Portal_WG",
+      "url": "https://vh6282741.eurodir.ru/apk/WARPv1_90.conf",
+      "category": "Прочие полезности!"
+    }
+  ]
+}
